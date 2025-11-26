@@ -1,0 +1,45 @@
+body{
+background-color: rgb(25, 29, 29);
+}
+.back{
+  background-image:url("WhatsApp Image 2025-09-28 at 2.43.27 PM.jpeg");
+   background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.opp{
+  position: relative;
+}
+#cityInput{
+  width: 600px;
+  height: 60px;
+}
+.icon{
+  position: absolute;
+  top: 50%;
+  right: 450px;
+  transform: translateY(-400%);
+  border: none;
+  cursor: pointer;
+  font-size: 25px;
+}
+.icon-circle-1{
+
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: #0078ff;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.icon-circle-1:hover{
+    background-color: #0078ff;
+    color:#fff;
+    border:none;
+}
